@@ -257,7 +257,7 @@ Tamamen el yapımı, tek ve eşsiz orijinal sanat eseridir (baskı değildir, ay
 
 ---
 
-## 5. Gece’ye Senin Ağzından İletebileceğin Tavsiye Mesajı
+## 5. Gece’ye Tavsiye Mesajı
 
 > Canım, senin Instagram’ına ve Shopier mağazana dışarıdan bir müşteri gözüyle detaylıca baktım, birkaç şey fark ettim ve paylaşmak istedim.
 >

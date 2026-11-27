@@ -270,3 +270,24 @@ Tamamen el yapımı, tek ve eşsiz orijinal sanat eseridir (baskı değildir, ay
 > 4. **Vitrin fotoğrafları ve açıklamalar:** Shopier’de kapak fotoğraflarını gün ışığında düz açık bir zeminde çekip her ürüne 2-3 açı (özellikle ajanda/laptop üstünde yapışmış hali) eklersen güven katlanır. Bir de banner’da profil fotoğrafın "Solgece" yazısının üstüne binmiş, onu ortalarsak çok temiz görünür.
 >
 > Senin için yeni Instagram biyografisi, 1 haftalık Reels fikirleri ve Shopier açıklama şablonları hazırladım. Hiç gözün korkmasın, önce sadece kargo barajını, biyografiyi ve birkaç ürün açıklamasını değiştirerek başlayalım; farkı çok hızlı göreceğiz. 🌈✨
+
+---
+
+## 6. Ek yorum
+**Kök neden:** Ürün kötü değil, mağazaya insan gelmiyor. Shopier pazar yeri değil; trafiği Sıla'nın kendi kanalları getirmek zorunda. Instagram'da 93 takipçi, son 12 gönderide 49 beğeni / 1 yorum.
+
+Öncelik sırasıyla tavsiyeler:
+
+1. **Önce ölç.** Bio linkindeki utm zaten var; Shopier panelinden sipariş kaynağını, IG Insights'tan izlenme/kaydetme/paylaşım/link tıklamasını haftalık tabloya yaz. Hunisiz büyüme körü körüne olur.
+2. **Reel'a yönel, süreç göster.** Reel'ler karuselden 3 kat fazla etkileşim alıyor (5,6 vs 2,0). Kesim/paketleme/hologram denemesi + "bunu arkadaşına gönder" tipi içerik. Hashtag'leri 5'e indir, aynı dört etiketi her gönderiye koyma.
+3. **Tek net CTA + fiyatı görünür yap.** Her gönderide tek eylem: "link profilde" ya da "DM at". Caption'a fiyat/kargo bilgisi ekle; üç adımlı profil→Shopier→ürün yolunu kısalt. Threads'te her gönderiye satış linki gömmek yerine hikâye/süreç paylaş, CTA'yı profilde bırak.
+4. **Kargo eşiğini 1.000 TL'den düşür** (~350–500 TL) ve hemen altına 40–100 TL'lik küçük add-on ürünler koy. Tek sticker alan kargo ödemesin.
+5. **Üç fiyat katmanı kur:** erişilebilir sticker/baskı → imzalı, numaralı, gerçekten sınırlı edisyon → kişiye özel sipariş (Shopier'da görünürlüğü kapalı, sadece direkt linkli ürün).
+6. **Sosyal kanıt üret.** İlk siparişlere DM'den verilen kupon kodu karşılığında yorum iste. 5.000 TL üstü tablolar için düz zemin, sabit ışık, ölçek ve imza detayı çekimi — telefon fotoğrafı o segmentte dönüşümü düşürüyor.
+7. **Etsy'yı yan kanal olarak dene** (Shopier'ın yerine değil): Etsy pazar yeri olduğu için hazır talep getiriyor. Threads'te ücretli büyüme yok, orası sadece keşif alanı.
+
+Tek hamle seçmek gerekirse: **huni ölçümünü kurup Reel + süreç içeriğiyle trafiği Shopier'a taşımak**; mağaza iyileştirmeleri ikinci sıradaki kaldıraç.
+
+30 günlük ölçülebilir hedef: takipçi 93→150, gönderi başına beğeni ~4→8, haftalık gerçek yorum 1→10, link tıklaması ve sepet ortalaması artık kayıt altında. Bunlar tahmin değil, öneri hedefler.
+
+Detaylı rapor: `knowledge/solgece-satis-gorunurluk-analizi-2026-11-27.md`. Bugün yine salt okuma — hiçbir paylaşım, yorum, DM veya ürün değişikliği yapılmadı.

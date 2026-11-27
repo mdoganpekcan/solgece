@@ -285,9 +285,3 @@ Tamamen el yapımı, tek ve eşsiz orijinal sanat eseridir (baskı değildir, ay
 5. **Üç fiyat katmanı kur:** erişilebilir sticker/baskı → imzalı, numaralı, gerçekten sınırlı edisyon → kişiye özel sipariş (Shopier'da görünürlüğü kapalı, sadece direkt linkli ürün).
 6. **Sosyal kanıt üret.** İlk siparişlere DM'den verilen kupon kodu karşılığında yorum iste. 5.000 TL üstü tablolar için düz zemin, sabit ışık, ölçek ve imza detayı çekimi — telefon fotoğrafı o segmentte dönüşümü düşürüyor.
 7. **Etsy'yı yan kanal olarak dene** (Shopier'ın yerine değil): Etsy pazar yeri olduğu için hazır talep getiriyor. Threads'te ücretli büyüme yok, orası sadece keşif alanı.
-
-Tek hamle seçmek gerekirse: **huni ölçümünü kurup Reel + süreç içeriğiyle trafiği Shopier'a taşımak**; mağaza iyileştirmeleri ikinci sıradaki kaldıraç.
-
-30 günlük ölçülebilir hedef: takipçi 93→150, gönderi başına beğeni ~4→8, haftalık gerçek yorum 1→10, link tıklaması ve sepet ortalaması artık kayıt altında. Bunlar tahmin değil, öneri hedefler.
-
-Detaylı rapor: `knowledge/solgece-satis-gorunurluk-analizi-2026-11-27.md`. Bugün yine salt okuma — hiçbir paylaşım, yorum, DM veya ürün değişikliği yapılmadı.
